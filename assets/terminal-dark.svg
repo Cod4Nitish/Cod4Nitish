@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="326" viewBox="0 0 860 326" role="img" aria-labelledby="tt td">
+<title id="tt">nitish@github terminal</title>
+<desc id="td">Terminal: whoami prints nitish, AI engineer (agents, RAG, multi-agent); cat stack.txt prints Python, TypeScript, FastAPI, Next.js, LangGraph, LangChain, Claude / Gemini / OpenAI APIs, PostgreSQL; ls projects lists ForgeMind, Bhumi Help, DropMorph, CodeSense AI, CallbackCV, MRStay AI; status prints open to SDE / AI-engineer roles from January 2027, India or remote.</desc>
+<style>@keyframes l0{0%,2.375%{opacity:0}2.500%,91.250%{opacity:1}93.750%,100%{opacity:0}}.l0{animation:l0 16.0s linear infinite both}@keyframes v1{0%,4.062%{transform:translateX(0)}6.688%,100%{transform:translateX(54px)}}.v1{animation:v1 16.0s infinite both;animation-timing-function:steps(6,end)}@keyframes k1{0%,8.875%{opacity:1}9.063%,100%{opacity:0}}.k1{animation:k1 16.0s linear infinite both}@keyframes l1{0%,9.375%{opacity:0}9.500%,91.250%{opacity:1}93.750%,100%{opacity:0}}.l1{animation:l1 16.0s linear infinite both}@keyframes l2{0%,14.875%{opacity:0}15.000%,91.250%{opacity:1}93.750%,100%{opacity:0}}.l2{animation:l2 16.0s linear infinite both}@keyframes v3{0%,16.562%{transform:translateX(0)}22.250%,100%{transform:translateX(117px)}}.v3{animation:v3 16.0s infinite both;animation-timing-function:steps(13,end)}@keyframes k3{0%,24.438%{opacity:1}24.625%,100%{opacity:0}}.k3{animation:k3 16.0s linear infinite both}@keyframes l3{0%,24.938%{opacity:0}25.062%,91.250%{opacity:1}93.750%,100%{opacity:0}}.l3{animation:l3 16.0s linear infinite both}@keyframes l4{0%,26.062%{opacity:0}26.187%,91.250%{opacity:1}93.750%,100%{opacity:0}}.l4{animation:l4 16.0s linear infinite both}@keyframes l5{0%,31.562%{opacity:0}31.687%,91.250%{opacity:1}93.750%,100%{opacity:0}}.l5{animation:l5 16.0s linear infinite both}@keyframes v6{0%,33.250%{transform:translateX(0)}38.500%,100%{transform:translateX(108px)}}.v6{animation:v6 16.0s infinite both;animation-timing-function:steps(12,end)}@keyframes k6{0%,40.687%{opacity:1}40.875%,100%{opacity:0}}.k6{animation:k6 16.0s linear infinite both}@keyframes l6{0%,41.188%{opacity:0}41.312%,91.250%{opacity:1}93.750%,100%{opacity:0}}.l6{animation:l6 16.0s linear infinite both}@keyframes l7{0%,46.688%{opacity:0}46.812%,91.250%{opacity:1}93.750%,100%{opacity:0}}.l7{animation:l7 16.0s linear infinite both}@keyframes v8{0%,48.375%{transform:translateX(0)}51.000%,100%{transform:translateX(54px)}}.v8{animation:v8 16.0s infinite both;animation-timing-function:steps(6,end)}@keyframes k8{0%,53.188%{opacity:1}53.375%,100%{opacity:0}}.k8{animation:k8 16.0s linear infinite both}@keyframes l8{0%,53.688%{opacity:0}53.812%,91.250%{opacity:1}93.750%,100%{opacity:0}}.l8{animation:l8 16.0s linear infinite both}@keyframes l9{0%,59.187%{opacity:0}59.312%,91.250%{opacity:1}93.750%,100%{opacity:0}}.l9{animation:l9 16.0s linear infinite both}@keyframes blink{0%,50%{opacity:1}50.01%,100%{opacity:0}}.blink{animation:blink 1.1s step-end infinite}@media (prefers-reduced-motion: reduce){.ln,.blink,[class^=k]{animation:none!important;opacity:1!important}.cov{display:none}}</style>
+<rect x="0.5" y="0.5" width="859" height="325" rx="10" fill="#010409" stroke="#30363d"/>
+<path d="M0.5 10.5a10 10 0 0 1 10-10h839a10 10 0 0 1 10 10v26h-859z" fill="#161b22" stroke="#30363d"/>
+<circle cx="22" cy="19" r="6" fill="#ff5f57"/><circle cx="42" cy="19" r="6" fill="#febc2e"/><circle cx="62" cy="19" r="6" fill="#28c840"/>
+<text x="430.0" y="23" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#7d8590">nitish@github: ~</text>
+<rect x="748" y="13" width="10" height="10" rx="2" fill="#0e4429"/>
+<rect x="761" y="13" width="10" height="10" rx="2" fill="#006d32"/>
+<rect x="774" y="13" width="10" height="10" rx="2" fill="#161b22"/>
+<rect x="787" y="13" width="10" height="10" rx="2" fill="#26a641"/>
+<rect x="800" y="13" width="10" height="10" rx="2" fill="#39d353"/>
+<rect x="813" y="13" width="10" height="10" rx="2" fill="#006d32"/>
+<rect x="826" y="13" width="10" height="10" rx="2" fill="#0e4429"/>
+<g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" style="white-space:pre">
+<g class="ln l0">
+<text x="28" y="76" fill="#39d353" font-weight="700">$</text>
+<text x="46" y="76" fill="#c9d1d9" textLength="54" lengthAdjust="spacingAndGlyphs">whoami</text>
+<g class="cov v1">
+<rect x="46" y="60" width="67" height="22" fill="#010409"/>
+<rect class="k1" x="46" y="62" width="9" height="18" fill="#39d353"/>
+</g></g>
+<text class="ln l1" x="28" y="100" fill="#c9d1d9">nitish — AI engineer (agents, RAG, multi-agent)</text>
+<g class="ln l2">
+<text x="28" y="124" fill="#39d353" font-weight="700">$</text>
+<text x="46" y="124" fill="#c9d1d9" textLength="117" lengthAdjust="spacingAndGlyphs">cat stack.txt</text>
+<g class="cov v3">
+<rect x="46" y="108" width="130" height="22" fill="#010409"/>
+<rect class="k3" x="46" y="110" width="9" height="18" fill="#39d353"/>
+</g></g>
+<text class="ln l3" x="28" y="148" fill="#c9d1d9">Python · TypeScript · FastAPI · Next.js · LangGraph · LangChain</text>
+<text class="ln l4" x="28" y="172" fill="#7d8590">Claude / Gemini / OpenAI APIs · PostgreSQL</text>
+<g class="ln l5">
+<text x="28" y="196" fill="#39d353" font-weight="700">$</text>
+<text x="46" y="196" fill="#c9d1d9" textLength="108" lengthAdjust="spacingAndGlyphs">ls projects/</text>
+<g class="cov v6">
+<rect x="46" y="180" width="121" height="22" fill="#010409"/>
+<rect class="k6" x="46" y="182" width="9" height="18" fill="#39d353"/>
+</g></g>
+<text class="ln l6" x="28" y="220" fill="#c9d1d9">ForgeMind  BhumiHelp  DropMorph  CodeSenseAI  CallbackCV  MRStayAI</text>
+<g class="ln l7">
+<text x="28" y="244" fill="#39d353" font-weight="700">$</text>
+<text x="46" y="244" fill="#c9d1d9" textLength="54" lengthAdjust="spacingAndGlyphs">status</text>
+<g class="cov v8">
+<rect x="46" y="228" width="67" height="22" fill="#010409"/>
+<rect class="k8" x="46" y="230" width="9" height="18" fill="#39d353"/>
+</g></g>
+<text class="ln l8" x="28" y="268" fill="#c9d1d9">open to SDE / AI-engineer roles · Jan 2027 · India or remote</text>
+<g class="ln l9"><text x="28" y="292" fill="#39d353" font-weight="700">$</text><rect class="blink" x="46" y="278" width="9" height="18" fill="#39d353"/></g>
+</g></svg>

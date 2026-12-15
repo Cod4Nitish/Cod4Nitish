@@ -64,10 +64,7 @@ More: [Pustak Vihar](https://pustak-vihar.pages.dev/) (live shop for my family's
 
 <!-- The block between the OSS markers is rewritten daily by .github/workflows/profile.yml from merged PRs to repos I don't own. -->
 <!--OSS:START-->
-- [docs: fix recovery flow Mermaid render](https://github.com/shaunmortal/online-assessment/pull/4) in [shaunmortal/online-assessment](https://github.com/shaunmortal/online-assessment) (2026-10-01)
-- [docs: add colorful stack and contributors](https://github.com/shaunmortal/online-assessment/pull/3) in [shaunmortal/online-assessment](https://github.com/shaunmortal/online-assessment) (2026-10-01)
-- [docs: polish ExamShield README](https://github.com/shaunmortal/online-assessment/pull/2) in [shaunmortal/online-assessment](https://github.com/shaunmortal/online-assessment) (2026-10-01)
-- [docs: add ExamShield architecture and challenge alignment](https://github.com/shaunmortal/online-assessment/pull/1) in [shaunmortal/online-assessment](https://github.com/shaunmortal/online-assessment) (2026-10-01)
+_First PRs in progress._
 <!--OSS:END-->
 
 In progress: [langchain-ai/langchain#42220](https://github.com/langchain-ai/langchain/issues/42220) (fix(anthropic): clear error when the API key is missing)
